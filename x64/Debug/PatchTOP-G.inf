@@ -1,0 +1,62 @@
+;
+; PatchTOP-G.inf
+;
+
+[Version]
+Signature   = "$WINDOWS NT$"
+Class       = System ; TODO: specify appropriate Class
+ClassGuid   = {4d36e97d-e325-11ce-bfc1-08002be10318} ; TODO: specify appropriate ClassGuid
+Provider    = %ManufacturerName%
+CatalogFile = PatchTOP-G.cat
+DriverVer = 12/22/2026,16.30.14.9
+PnpLockdown = 1
+
+[DestinationDirs]
+DefaultDestDir = 13
+
+[SourceDisksNames]
+1 = %DiskName%,,,""
+
+[SourceDisksFiles]
+PatchTOP-G.sys  = 1,,
+
+;*****************************************
+; Install Section
+;*****************************************
+
+[Manufacturer]
+%ManufacturerName% = Standard,NTamd64.10.0...16299 ; %13% support introduced in build 16299
+
+[Standard.NTamd64.10.0...16299]
+%PatchTOP-G.DeviceDesc% = PatchTOP-G_Device, Root\PatchTOP-G ; TODO: edit hw-id
+
+[PatchTOP-G_Device.NT]
+CopyFiles = File_Copy
+
+[File_Copy]
+PatchTOP-G.sys
+
+;-------------- Service installation
+[PatchTOP-G_Device.NT.Services]
+AddService = PatchTOP-G,%SPSVCINST_ASSOCSERVICE%, PatchTOP-G_Service_Inst
+
+; -------------- PatchTOP-G driver install sections
+[PatchTOP-G_Service_Inst]
+DisplayName    = %PatchTOP-G.SVCDESC%
+ServiceType    = 1               ; SERVICE_KERNEL_DRIVER
+StartType      = 3               ; SERVICE_DEMAND_START
+ErrorControl   = 1               ; SERVICE_ERROR_NORMAL
+ServiceBinary  = %13%\PatchTOP-G.sys
+
+[PatchTOP-G_Device.NT.Wdf]
+KmdfService = PatchTOP-G, PatchTOP-G_wdfsect
+
+[PatchTOP-G_wdfsect]
+KmdfLibraryVersion = 1.15
+
+[Strings]
+SPSVCINST_ASSOCSERVICE = 0x00000002
+ManufacturerName = "<Your manufacturer name>" ;TODO: Replace with your manufacturer name
+DiskName = "PatchTOP-G Installation Disk"
+PatchTOP-G.DeviceDesc = "PatchTOP-G Device"
+PatchTOP-G.SVCDESC = "PatchTOP-G Service"

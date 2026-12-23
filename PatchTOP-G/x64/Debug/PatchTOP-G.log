@@ -1,0 +1,23 @@
+﻿  Building 'PatchTOP-G' with toolset 'WindowsKernelModeDriver10.0' and the 'Universal' target platform.
+  Stamping x64\Debug\PatchTOP-G.inf
+  Stamping [Version] section with DriverVer=12/22/2026,16.30.14.9
+  Driver.c
+  PatchTOP-G.vcxproj -> C:\Users\AlaZar\source\repos\PatchTOP-G\x64\Debug\PatchTOP-G.sys
+  Done Adding Additional Store
+  Successfully signed: C:\Users\AlaZar\source\repos\PatchTOP-G\x64\Debug\PatchTOP-G.sys
+  
+  Driver is 'Universal'.
+  .........................
+  Signability test complete.
+  
+  Errors:
+  None
+  
+  Warnings:
+  None
+  
+  Catalog generation complete.
+  C:\Users\AlaZar\source\repos\PatchTOP-G\x64\Debug\PatchTOP-G\patchtop-g.cat
+  Done Adding Additional Store
+  Successfully signed: C:\Users\AlaZar\source\repos\PatchTOP-G\x64\Debug\PatchTOP-G\patchtop-g.cat
+  

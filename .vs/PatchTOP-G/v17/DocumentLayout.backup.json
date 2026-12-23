@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AlaZar\\source\\repos\\PatchTOP-G\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96635C96-C1A9-4FDD-8B03-DEC06C0F8597}|PatchTOP-G\\PatchTOP-G.vcxproj|C:\\Users\\AlaZar\\source\\repos\\PatchTOP-G\\PatchTOP-G\\Driver.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{96635C96-C1A9-4FDD-8B03-DEC06C0F8597}|PatchTOP-G\\PatchTOP-G.vcxproj|solutionrelative:PatchTOP-G\\Driver.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AlaZar\\source\\repos\\PatchTOP-G\\PatchTOP-G\\x64\\Debug\\inf2catOutput.log||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PatchTOP-G\\x64\\Debug\\inf2catOutput.log||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppBuild.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96635C96-C1A9-4FDD-8B03-DEC06C0F8597}|PatchTOP-G\\PatchTOP-G.vcxproj|C:\\Users\\AlaZar\\source\\repos\\PatchTOP-G\\PatchTOP-G\\Device.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{96635C96-C1A9-4FDD-8B03-DEC06C0F8597}|PatchTOP-G\\PatchTOP-G.vcxproj|solutionrelative:PatchTOP-G\\Device.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "inf2catOutput.log",
+              "DocumentMoniker": "C:\\Users\\AlaZar\\source\\repos\\PatchTOP-G\\PatchTOP-G\\x64\\Debug\\inf2catOutput.log",
+              "RelativeDocumentMoniker": "PatchTOP-G\\x64\\Debug\\inf2catOutput.log",
+              "ToolTip": "C:\\Users\\AlaZar\\source\\repos\\PatchTOP-G\\PatchTOP-G\\x64\\Debug\\inf2catOutput.log",
+              "RelativeToolTip": "PatchTOP-G\\x64\\Debug\\inf2catOutput.log",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAG/SURBVDhPrZRNTgIxFMerDIaEhHgU97JxwUKGGaNeQJdyCY0XUBDWGhg4AB\u002BuvQk7OQCRFTP1fXWmMxUMCT94ee177eu/LVQdFK31kTSJ0WgEIa0SMJ2A6QTHcF9iicQqlYpa/6zv2\u002B2HD5nuEkWR/l4udRzHZBtjGzFor1YrPR6P9WKx0MNhpN96vTuZThyLJ1AJLK/iJFFxjBanBsXIozqkWq2qev1c1Wq19063e0ZBwBNP4JaQ6WRC/i8ajQb5wWBAvnxyghpOqQPkC8L5IEEQKjgxaqOTFsCd65tb6nmlkur1\u002BxwXCgX58KfT7QptwvCK52wrSLcJvtUKOABkQ6HFXwbGsmMRBkchzpjNphLZDSrEn5G1qnsp\u002BPEtheloXouRnXDTTjhb5tXmeyg0IgzuliHp\u002By0OANbiOCDXp1IYo3mMUxBT8/mMA/8QhGH6ZzC4Zwi5ZqoQB9M3h62I/\u002B/SAQpniBmtPvdQyGeYUdgyX8pl05eIBSxmTzQYEYbc42AuJQWLGJNQEcrJG4A4BTHneSW2sqfKOyybkxXMPbAvrx3IsyLzkPJFmUcWYtDntjG6lIvnp8cvKXNIlPoFvstpJRlQPIAAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-19T23:46:22.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Microsoft.CppBuild.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppBuild.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppBuild.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppBuild.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppBuild.targets",
+              "ViewState": "AgIAAO8BAAAAAAAAAAD4v/4BAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-12-19T18:58:04.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Device.c",
+              "DocumentMoniker": "C:\\Users\\AlaZar\\source\\repos\\PatchTOP-G\\PatchTOP-G\\Device.c",
+              "RelativeDocumentMoniker": "PatchTOP-G\\Device.c",
+              "ToolTip": "C:\\Users\\AlaZar\\source\\repos\\PatchTOP-G\\PatchTOP-G\\Device.c",
+              "RelativeToolTip": "PatchTOP-G\\Device.c",
+              "ViewState": "AgIAABQAAACAZGZmZmYKwBgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-19T18:41:46.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Driver.c",
+              "DocumentMoniker": "C:\\Users\\AlaZar\\source\\repos\\PatchTOP-G\\PatchTOP-G\\Driver.c",
+              "RelativeDocumentMoniker": "PatchTOP-G\\Driver.c",
+              "ToolTip": "C:\\Users\\AlaZar\\source\\repos\\PatchTOP-G\\PatchTOP-G\\Driver.c",
+              "RelativeToolTip": "PatchTOP-G\\Driver.c",
+              "ViewState": "AgIAAO4AAAAAAAAAAAAuwAQBAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-17T22:32:15.549Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
