@@ -16,8 +16,11 @@ The goal is to better understand how Windows manages processes internally and ex
 - **Process Lifecycle** – Investigating how Windows handles process creation and termination.
 - **Kernel-Level Manipulation** – Experimenting with process-related structures and state transitions.
 - **Windows Internals** – Understanding the interaction between documented kernel APIs and internal implementation details.
+
+DebugView captures process creation and termination events, including image paths, command-line information, and cases where creation information is unavailable during termination callbacks.
   <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d2a90ae8-7beb-4adc-8367-f2be622317d5" />
-  <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7e56dedf-4e2a-4992-8a4a-284c8084fecd" />
+  <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/2268b4ac-52f3-427b-a200-bf2d75b2fab3" />
+
 
 
 ## Project Structure
